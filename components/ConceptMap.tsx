@@ -191,7 +191,7 @@ export default function ConceptMap({ nodes, edges, onNodeClick }: ConceptMapProp
             'text-valign': 'center',
             'text-halign': 'center',
             'text-wrap': 'wrap',
-            'text-max-width': 80,
+            'text-max-width': '80px',
           },
         },
         {
