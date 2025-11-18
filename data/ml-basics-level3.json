@@ -1,0 +1,682 @@
+{
+  "name": "機器學習基礎 - 第三層：演算法層",
+  "description": "經典機器學習演算法，包含線性模型、樹模型、支持向量機、聚類演算法、降維技術",
+  "level": 3,
+  "nodes": [
+    {
+      "id": "3.1.1",
+      "name": "線性回歸",
+      "description": "最基本的回歸演算法，透過最小化均方誤差找到最佳擬合直線或超平面，預測連續數值",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["1.1.2", "1.2.1", "2.3.1", "2.1.1"],
+      "related": ["3.1.2", "3.1.3"],
+      "tags": ["線性模型", "回歸", "最小平方法"],
+      "difficulty": "beginner",
+      "crossDiscipline": "統計學",
+      "estimatedTime": "4-5 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/線性回歸"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://scikit-learn.org/stable/modules/linear_model.html#ordinary-least-squares"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "3.1.2",
+      "name": "邏輯回歸",
+      "description": "用於二元或多元分類的線性模型，使用 Sigmoid 函數將線性組合映射到 [0,1] 機率區間",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["3.1.1", "1.3.2", "2.3.1"],
+      "related": ["3.1.3", "3.1.4"],
+      "tags": ["線性模型", "分類", "機率模型", "Sigmoid"],
+      "difficulty": "beginner",
+      "crossDiscipline": "統計學",
+      "estimatedTime": "4-5 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/邏輯回歸"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "3.1.3",
+      "name": "Ridge & Lasso 回歸",
+      "description": "加入正則化的線性回歸，Ridge（L2）防止係數過大，Lasso（L1）可進行特徵選擇",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["3.1.1", "2.2.3"],
+      "related": ["3.1.4"],
+      "tags": ["線性模型", "正則化", "L1", "L2", "特徵選擇"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "統計學",
+      "estimatedTime": "5-6 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/岭回归",
+          "https://zh.wikipedia.org/wiki/套索回归"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://scikit-learn.org/stable/modules/linear_model.html#ridge-regression"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "3.1.4",
+      "name": "正則化技術",
+      "description": "通用的正則化概念與技術，包含 L1、L2、Elastic Net 正則化，用於控制模型複雜度",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["2.2.3", "2.2.4"],
+      "related": ["3.1.3"],
+      "tags": ["正則化", "模型複雜度", "過擬合防止"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "優化理論",
+      "estimatedTime": "4-5 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/正则化_(数学)"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "3.2.1",
+      "name": "決策樹",
+      "description": "基於樹狀結構的模型，透過特徵分割遞迴劃分資料，可用於分類與回歸，具有良好的可解釋性",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["1.3.1", "2.1.1", "2.2.1"],
+      "related": ["3.2.2", "3.2.3"],
+      "tags": ["決策樹", "分類", "回歸", "可解釋性"],
+      "difficulty": "beginner",
+      "crossDiscipline": "資料科學",
+      "estimatedTime": "5-6 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/決策樹學習"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://scikit-learn.org/stable/modules/tree.html"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "3.2.2",
+      "name": "隨機森林",
+      "description": "集成多棵決策樹的模型，透過 Bootstrap 取樣與特徵隨機性提升泛化能力，減少過擬合",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["3.2.1", "2.2.3"],
+      "related": ["3.2.3"],
+      "tags": ["集成學習", "隨機森林", "Bagging", "決策樹"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "資料科學",
+      "estimatedTime": "5-6 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/隨機森林"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://scikit-learn.org/stable/modules/ensemble.html#forest"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "3.2.3",
+      "name": "梯度提升樹",
+      "description": "GBDT（Gradient Boosting Decision Tree）透過逐步加入新樹來修正前一輪的殘差，強大的集成方法",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["3.2.1", "2.3.2"],
+      "related": ["3.2.2", "3.2.4"],
+      "tags": ["集成學習", "GBDT", "Boosting", "梯度提升"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "資料科學",
+      "estimatedTime": "6-7 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/梯度提升"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://scikit-learn.org/stable/modules/ensemble.html#gradient-boosting"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "3.2.4",
+      "name": "XGBoost / LightGBM",
+      "description": "高效能的梯度提升實作，XGBoost 與 LightGBM 在速度與效能上都有重大改進，廣泛用於競賽",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["3.2.3"],
+      "related": ["3.2.2"],
+      "tags": ["集成學習", "XGBoost", "LightGBM", "高效能"],
+      "difficulty": "advanced",
+      "crossDiscipline": "資料科學",
+      "estimatedTime": "6-8 小時",
+      "resources": {
+        "articles": [],
+        "videos": [],
+        "papers": [
+          "https://arxiv.org/abs/1603.02754"
+        ],
+        "code": [
+          "https://xgboost.readthedocs.io/",
+          "https://lightgbm.readthedocs.io/"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "3.3.1",
+      "name": "SVM 基本概念",
+      "description": "支持向量機（SVM）尋找最大間隔超平面分離不同類別，基於結構風險最小化原則",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["1.1.2", "1.1.4", "2.1.1"],
+      "related": ["3.3.2", "3.3.3"],
+      "tags": ["SVM", "支持向量", "分類", "最大間隔"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "統計學習",
+      "estimatedTime": "6-7 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/支持向量机"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://scikit-learn.org/stable/modules/svm.html"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "3.3.2",
+      "name": "核技巧",
+      "description": "Kernel Trick 將資料映射到高維空間而不需明確計算，常用核函數包含線性、多項式、RBF（高斯）核",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["3.3.1", "1.1.4"],
+      "related": ["3.3.3"],
+      "tags": ["SVM", "核函數", "特徵映射", "RBF"],
+      "difficulty": "advanced",
+      "crossDiscipline": "數學",
+      "estimatedTime": "6-8 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/核技巧"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "3.3.3",
+      "name": "軟邊界 SVM",
+      "description": "允許部分資料點違反間隔約束，引入懲罰參數 C 平衡間隔大小與分類錯誤，適用於線性不可分資料",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["3.3.1"],
+      "related": ["3.3.2"],
+      "tags": ["SVM", "軟邊界", "懲罰參數", "容錯"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "優化理論",
+      "estimatedTime": "5-6 小時",
+      "resources": {
+        "articles": [],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "3.4.1",
+      "name": "K-means",
+      "description": "最常用的聚類演算法，將資料分成 K 個群集，迭代更新中心點與樣本分配直到收斂",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["1.1.1", "2.1.2"],
+      "related": ["3.4.2", "3.4.3"],
+      "tags": ["聚類", "非監督學習", "K-means", "中心點"],
+      "difficulty": "beginner",
+      "crossDiscipline": "資料探勘",
+      "estimatedTime": "4-5 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/K-平均算法"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://scikit-learn.org/stable/modules/clustering.html#k-means"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "3.4.2",
+      "name": "階層式聚類",
+      "description": "層次聚類（Hierarchical Clustering）建立樹狀結構，分為凝聚式（由下而上）與分裂式（由上而下）",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["2.1.2"],
+      "related": ["3.4.1", "3.4.3"],
+      "tags": ["聚類", "非監督學習", "階層式", "樹狀圖"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "資料探勘",
+      "estimatedTime": "5-6 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/階層式聚類"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://scikit-learn.org/stable/modules/clustering.html#hierarchical-clustering"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "3.4.3",
+      "name": "DBSCAN",
+      "description": "基於密度的聚類演算法，可發現任意形狀的群集並識別離群點，不需預先指定群集數量",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["2.1.2"],
+      "related": ["3.4.1", "3.4.2"],
+      "tags": ["聚類", "非監督學習", "密度聚類", "離群點檢測"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "資料探勘",
+      "estimatedTime": "5-6 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/DBSCAN"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://scikit-learn.org/stable/modules/clustering.html#dbscan"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "3.5.1",
+      "name": "主成分分析",
+      "description": "PCA（Principal Component Analysis）透過特徵值分解將資料投影到主成分方向，實現降維與去相關",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["1.1.3", "1.1.4", "2.1.2"],
+      "related": ["3.5.2", "3.5.3"],
+      "tags": ["降維", "PCA", "特徵提取", "非監督學習"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "統計學",
+      "estimatedTime": "6-7 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/主成分分析"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://scikit-learn.org/stable/modules/decomposition.html#pca"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "3.5.2",
+      "name": "t-SNE",
+      "description": "t-distributed Stochastic Neighbor Embedding，非線性降維技術，常用於高維資料視覺化",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["3.5.1", "1.3.3"],
+      "related": ["3.5.3"],
+      "tags": ["降維", "視覺化", "非線性降維", "t-SNE"],
+      "difficulty": "advanced",
+      "crossDiscipline": "資料視覺化",
+      "estimatedTime": "5-6 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/T-分布随机邻域嵌入"
+        ],
+        "videos": [],
+        "papers": [
+          "https://www.jmlr.org/papers/volume9/vandermaaten08a/vandermaaten08a.pdf"
+        ],
+        "code": [
+          "https://scikit-learn.org/stable/modules/manifold.html#t-sne"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "3.5.3",
+      "name": "自編碼器",
+      "description": "Autoencoder 透過神經網路學習資料的低維表示，包含編碼器與解碼器，可用於降維、去噪、生成",
+      "category": "演算法層",
+      "level": 3,
+      "prerequisites": ["2.1.2", "2.3.2"],
+      "related": ["3.5.1", "3.5.2"],
+      "tags": ["降維", "神經網路", "自編碼器", "表示學習"],
+      "difficulty": "advanced",
+      "crossDiscipline": "深度學習",
+      "estimatedTime": "7-8 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/自编码器"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    }
+  ],
+  "edges": [
+    {
+      "source": "3.1.1",
+      "target": "3.1.2",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "3.1.1",
+      "target": "3.1.3",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "3.1.3",
+      "target": "3.1.4",
+      "type": "related",
+      "strength": "strong"
+    },
+    {
+      "source": "3.2.1",
+      "target": "3.2.2",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "3.2.1",
+      "target": "3.2.3",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "3.2.3",
+      "target": "3.2.4",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "3.2.2",
+      "target": "3.2.4",
+      "type": "related",
+      "strength": "medium"
+    },
+    {
+      "source": "3.3.1",
+      "target": "3.3.2",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "3.3.1",
+      "target": "3.3.3",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "3.3.2",
+      "target": "3.3.3",
+      "type": "related",
+      "strength": "medium"
+    },
+    {
+      "source": "3.4.1",
+      "target": "3.4.2",
+      "type": "related",
+      "strength": "medium"
+    },
+    {
+      "source": "3.4.1",
+      "target": "3.4.3",
+      "type": "related",
+      "strength": "medium"
+    },
+    {
+      "source": "3.4.2",
+      "target": "3.4.3",
+      "type": "related",
+      "strength": "medium"
+    },
+    {
+      "source": "3.5.1",
+      "target": "3.5.2",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "3.5.1",
+      "target": "3.5.3",
+      "type": "related",
+      "strength": "medium"
+    },
+    {
+      "source": "3.5.2",
+      "target": "3.5.3",
+      "type": "related",
+      "strength": "medium"
+    },
+    {
+      "source": "1.1.2",
+      "target": "3.1.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.2.1",
+      "target": "3.1.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "2.3.1",
+      "target": "3.1.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "2.1.1",
+      "target": "3.1.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.3.2",
+      "target": "3.1.2",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "2.3.1",
+      "target": "3.1.2",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "2.2.3",
+      "target": "3.1.3",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "2.2.3",
+      "target": "3.1.4",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "2.2.4",
+      "target": "3.1.4",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "1.3.1",
+      "target": "3.2.1",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "2.1.1",
+      "target": "3.2.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "2.2.1",
+      "target": "3.2.1",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "2.2.3",
+      "target": "3.2.2",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "2.3.2",
+      "target": "3.2.3",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "1.1.2",
+      "target": "3.3.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.1.4",
+      "target": "3.3.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "2.1.1",
+      "target": "3.3.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.1.4",
+      "target": "3.3.2",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.1.1",
+      "target": "3.4.1",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "2.1.2",
+      "target": "3.4.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "2.1.2",
+      "target": "3.4.2",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "2.1.2",
+      "target": "3.4.3",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.1.3",
+      "target": "3.5.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.1.4",
+      "target": "3.5.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "2.1.2",
+      "target": "3.5.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.3.3",
+      "target": "3.5.2",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "2.1.2",
+      "target": "3.5.3",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "2.3.2",
+      "target": "3.5.3",
+      "type": "prerequisite",
+      "strength": "medium"
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-11-19",
+    "totalNodes": 17,
+    "author": "AI Learning Map Project",
+    "description": "經典機器學習演算法層，涵蓋線性模型、樹模型、SVM、聚類、降維等核心演算法"
+  }
+}

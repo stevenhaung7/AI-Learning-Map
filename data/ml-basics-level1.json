@@ -1,0 +1,393 @@
+{
+  "name": "機器學習基礎 - 第一層：數學基礎",
+  "description": "機器學習所需的核心數學知識，包含線性代數、微積分、機率統計",
+  "level": 1,
+  "nodes": [
+    {
+      "id": "1.1.1",
+      "name": "向量與矩陣",
+      "description": "向量的基本概念、向量運算、矩陣的定義與表示法、矩陣的基本性質",
+      "category": "數學基礎",
+      "level": 1,
+      "prerequisites": [],
+      "related": ["1.1.2"],
+      "tags": ["線性代數", "基礎數學", "向量", "矩陣"],
+      "difficulty": "beginner",
+      "crossDiscipline": "數學",
+      "estimatedTime": "3-4 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/向量",
+          "https://zh.wikipedia.org/wiki/矩陣"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "1.1.2",
+      "name": "矩陣運算",
+      "description": "矩陣加減法、矩陣乘法、轉置矩陣、逆矩陣的計算與應用",
+      "category": "數學基礎",
+      "level": 1,
+      "prerequisites": ["1.1.1"],
+      "related": ["1.1.3", "1.1.4"],
+      "tags": ["線性代數", "矩陣運算", "數值計算"],
+      "difficulty": "beginner",
+      "crossDiscipline": "數學",
+      "estimatedTime": "4-5 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/矩陣乘法"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://numpy.org/doc/stable/reference/routines.linalg.html"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "1.1.3",
+      "name": "特徵值與特徵向量",
+      "description": "特徵值與特徵向量的定義、計算方法、幾何意義與在機器學習中的應用（如 PCA）",
+      "category": "數學基礎",
+      "level": 1,
+      "prerequisites": ["1.1.2"],
+      "related": ["1.1.4"],
+      "tags": ["線性代數", "特徵分解", "PCA"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "數學",
+      "estimatedTime": "5-6 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/特徵值和特徵向量"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "1.1.4",
+      "name": "線性變換",
+      "description": "線性變換的定義、矩陣表示、旋轉、縮放、投影等變換及其在資料處理中的應用",
+      "category": "數學基礎",
+      "level": 1,
+      "prerequisites": ["1.1.2"],
+      "related": ["1.1.3"],
+      "tags": ["線性代數", "線性變換", "幾何變換"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "數學",
+      "estimatedTime": "4-5 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/線性變換"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "1.2.1",
+      "name": "導數與梯度",
+      "description": "導數的基本概念、多變數函數的梯度、梯度的幾何意義與方向導數",
+      "category": "數學基礎",
+      "level": 1,
+      "prerequisites": [],
+      "related": ["1.2.2", "1.2.3"],
+      "tags": ["微積分", "導數", "梯度", "優化"],
+      "difficulty": "beginner",
+      "crossDiscipline": "數學",
+      "estimatedTime": "4-5 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/導數",
+          "https://zh.wikipedia.org/wiki/梯度"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "1.2.2",
+      "name": "偏微分",
+      "description": "偏導數的定義、計算方法、多變數函數的微分、Hessian 矩陣",
+      "category": "數學基礎",
+      "level": 1,
+      "prerequisites": ["1.2.1"],
+      "related": ["1.2.3"],
+      "tags": ["微積分", "偏微分", "多變數微積分"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "數學",
+      "estimatedTime": "4-5 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/偏導數"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "1.2.3",
+      "name": "鏈式法則",
+      "description": "單變數與多變數的鏈式法則、複合函數的微分、在神經網路反向傳播中的核心應用",
+      "category": "數學基礎",
+      "level": 1,
+      "prerequisites": ["1.2.1", "1.2.2"],
+      "related": ["1.2.4"],
+      "tags": ["微積分", "鏈式法則", "反向傳播"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "數學",
+      "estimatedTime": "5-6 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/鏈式法則"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "1.2.4",
+      "name": "泰勒展開",
+      "description": "泰勒級數的定義、一階與二階近似、在優化演算法中的應用（如牛頓法）",
+      "category": "數學基礎",
+      "level": 1,
+      "prerequisites": ["1.2.1"],
+      "related": ["1.2.3"],
+      "tags": ["微積分", "泰勒級數", "函數近似"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "數學",
+      "estimatedTime": "4-5 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/泰勒級數"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "1.3.1",
+      "name": "機率基本概念",
+      "description": "樣本空間、事件、機率的定義與公理、機率的基本性質與運算",
+      "category": "數學基礎",
+      "level": 1,
+      "prerequisites": [],
+      "related": ["1.3.2"],
+      "tags": ["機率論", "統計學", "基礎數學"],
+      "difficulty": "beginner",
+      "crossDiscipline": "數學",
+      "estimatedTime": "3-4 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/機率"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "1.3.2",
+      "name": "條件機率與貝氏定理",
+      "description": "條件機率的定義、獨立事件、貝氏定理及其在機器學習中的應用（貝氏分類器）",
+      "category": "數學基礎",
+      "level": 1,
+      "prerequisites": ["1.3.1"],
+      "related": ["1.3.3"],
+      "tags": ["機率論", "貝氏定理", "條件機率"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "數學",
+      "estimatedTime": "4-5 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/貝氏定理",
+          "https://zh.wikipedia.org/wiki/條件機率"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "1.3.3",
+      "name": "機率分佈",
+      "description": "常見的機率分佈：常態分佈（高斯分佈）、伯努利分佈、多項式分佈及其性質與應用",
+      "category": "數學基礎",
+      "level": 1,
+      "prerequisites": ["1.3.1"],
+      "related": ["1.3.4"],
+      "tags": ["機率論", "機率分佈", "常態分佈"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "數學",
+      "estimatedTime": "5-6 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/機率分布",
+          "https://zh.wikipedia.org/wiki/常態分佈"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "1.3.4",
+      "name": "期望值與變異數",
+      "description": "期望值（平均值）的定義與計算、變異數與標準差、共變異數與相關係數",
+      "category": "數學基礎",
+      "level": 1,
+      "prerequisites": ["1.3.3"],
+      "related": ["1.3.5"],
+      "tags": ["統計學", "期望值", "變異數"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "數學",
+      "estimatedTime": "4-5 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/期望值",
+          "https://zh.wikipedia.org/wiki/變異數"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "1.3.5",
+      "name": "最大概似估計",
+      "description": "最大概似估計（MLE）的原理、參數估計方法、在機器學習模型訓練中的應用",
+      "category": "數學基礎",
+      "level": 1,
+      "prerequisites": ["1.3.3", "1.3.4"],
+      "related": ["1.3.2"],
+      "tags": ["統計學", "參數估計", "MLE"],
+      "difficulty": "advanced",
+      "crossDiscipline": "數學",
+      "estimatedTime": "5-6 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/最大似然估計"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    }
+  ],
+  "edges": [
+    {
+      "source": "1.1.1",
+      "target": "1.1.2",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.1.2",
+      "target": "1.1.3",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.1.2",
+      "target": "1.1.4",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.1.3",
+      "target": "1.1.4",
+      "type": "related",
+      "strength": "medium"
+    },
+    {
+      "source": "1.2.1",
+      "target": "1.2.2",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.2.1",
+      "target": "1.2.4",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "1.2.2",
+      "target": "1.2.3",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.2.1",
+      "target": "1.2.3",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.3.1",
+      "target": "1.3.2",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.3.1",
+      "target": "1.3.3",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.3.3",
+      "target": "1.3.4",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.3.3",
+      "target": "1.3.5",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.3.4",
+      "target": "1.3.5",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "1.3.2",
+      "target": "1.3.5",
+      "type": "related",
+      "strength": "medium"
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-11-19",
+    "totalNodes": 13,
+    "author": "AI Learning Map Project",
+    "description": "機器學習基礎的第一層數學知識，涵蓋線性代數、微積分、機率統計三大領域"
+  }
+}

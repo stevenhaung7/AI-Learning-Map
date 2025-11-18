@@ -1,0 +1,545 @@
+{
+  "name": "機器學習基礎 - 第四層：評估與應用",
+  "description": "模型評估指標、模型選擇調優方法、實務應用技巧",
+  "level": 4,
+  "nodes": [
+    {
+      "id": "4.1.1",
+      "name": "準確率、精確率、召回率",
+      "description": "分類模型基本評估指標：準確率（Accuracy）衡量整體正確率，精確率（Precision）衡量預測為正的準確度，召回率（Recall）衡量找出所有正樣本的能力",
+      "category": "整合應用",
+      "level": 4,
+      "prerequisites": ["2.1.1", "3.1.2"],
+      "related": ["4.1.2", "4.1.3", "4.1.4"],
+      "tags": ["模型評估", "分類指標", "混淆矩陣"],
+      "difficulty": "beginner",
+      "crossDiscipline": "統計學",
+      "estimatedTime": "3-4 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/精確率和召回率"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://scikit-learn.org/stable/modules/model_evaluation.html#classification-metrics"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "4.1.2",
+      "name": "F1-Score",
+      "description": "精確率與召回率的調和平均數，平衡兩者的表現，適用於不平衡資料集的評估",
+      "category": "整合應用",
+      "level": 4,
+      "prerequisites": ["4.1.1"],
+      "related": ["4.1.3"],
+      "tags": ["模型評估", "F1分數", "調和平均"],
+      "difficulty": "beginner",
+      "crossDiscipline": "統計學",
+      "estimatedTime": "2-3 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/F1分數"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "4.1.3",
+      "name": "ROC 曲線與 AUC",
+      "description": "ROC（Receiver Operating Characteristic）曲線展示不同閾值下的真陽性率與假陽性率，AUC（Area Under Curve）衡量模型區分能力",
+      "category": "整合應用",
+      "level": 4,
+      "prerequisites": ["4.1.1", "1.3.1"],
+      "related": ["4.1.2"],
+      "tags": ["模型評估", "ROC", "AUC", "閾值選擇"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "統計學",
+      "estimatedTime": "4-5 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/ROC曲線"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://scikit-learn.org/stable/modules/model_evaluation.html#roc-metrics"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "4.1.4",
+      "name": "混淆矩陣",
+      "description": "展示分類模型預測結果的矩陣，包含真陽性（TP）、真陰性（TN）、假陽性（FP）、假陰性（FN），是計算其他指標的基礎",
+      "category": "整合應用",
+      "level": 4,
+      "prerequisites": ["2.1.1"],
+      "related": ["4.1.1"],
+      "tags": ["模型評估", "混淆矩陣", "分類結果"],
+      "difficulty": "beginner",
+      "crossDiscipline": "統計學",
+      "estimatedTime": "2-3 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/混淆矩陣"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "4.2.1",
+      "name": "均方誤差",
+      "description": "MSE（Mean Squared Error）計算預測值與真實值差的平方平均，常用於回歸問題，對大誤差較敏感",
+      "category": "整合應用",
+      "level": 4,
+      "prerequisites": ["1.3.4", "3.1.1"],
+      "related": ["4.2.2", "4.2.3"],
+      "tags": ["模型評估", "回歸指標", "MSE"],
+      "difficulty": "beginner",
+      "crossDiscipline": "統計學",
+      "estimatedTime": "2-3 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/均方误差"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "4.2.2",
+      "name": "平均絕對誤差",
+      "description": "MAE（Mean Absolute Error）計算預測值與真實值差的絕對值平均，對離群值較不敏感",
+      "category": "整合應用",
+      "level": 4,
+      "prerequisites": ["3.1.1"],
+      "related": ["4.2.1", "4.2.3"],
+      "tags": ["模型評估", "回歸指標", "MAE"],
+      "difficulty": "beginner",
+      "crossDiscipline": "統計學",
+      "estimatedTime": "2-3 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/平均絕對誤差"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "4.2.3",
+      "name": "R² 決定係數",
+      "description": "R-squared 衡量模型解釋變異的比例，範圍 0-1，越接近 1 表示模型擬合越好",
+      "category": "整合應用",
+      "level": 4,
+      "prerequisites": ["1.3.4", "3.1.1"],
+      "related": ["4.2.1", "4.2.2"],
+      "tags": ["模型評估", "回歸指標", "R平方"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "統計學",
+      "estimatedTime": "3-4 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/決定係數"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "4.3.1",
+      "name": "超參數調整",
+      "description": "超參數是訓練前設定的參數（如學習率、樹深度），需透過驗證集或交叉驗證找到最佳值",
+      "category": "整合應用",
+      "level": 4,
+      "prerequisites": ["2.2.2", "2.2.5", "2.3.4"],
+      "related": ["4.3.2", "4.3.3"],
+      "tags": ["超參數", "模型調優", "驗證"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "機器學習",
+      "estimatedTime": "4-5 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/超參數優化"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "4.3.2",
+      "name": "網格搜索",
+      "description": "Grid Search 窮舉指定的超參數組合，透過交叉驗證找出最佳參數，適用於參數空間較小的情況",
+      "category": "整合應用",
+      "level": 4,
+      "prerequisites": ["4.3.1", "2.2.5"],
+      "related": ["4.3.3"],
+      "tags": ["超參數", "網格搜索", "窮舉搜索"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "優化",
+      "estimatedTime": "3-4 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/网格搜索"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://scikit-learn.org/stable/modules/grid_search.html"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "4.3.3",
+      "name": "貝氏優化",
+      "description": "Bayesian Optimization 用機率模型建模超參數與效能的關係，智慧選擇下一組參數，比網格搜索更有效率",
+      "category": "整合應用",
+      "level": 4,
+      "prerequisites": ["4.3.1", "1.3.2"],
+      "related": ["4.3.2"],
+      "tags": ["超參數", "貝氏優化", "高效搜索"],
+      "difficulty": "advanced",
+      "crossDiscipline": "優化",
+      "estimatedTime": "5-6 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/贝叶斯优化"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "4.4.1",
+      "name": "特徵選擇",
+      "description": "從原始特徵中選出最相關的子集，方法包含過濾法（Filter）、包裝法（Wrapper）、嵌入法（Embedded），提升模型效能與可解釋性",
+      "category": "整合應用",
+      "level": 4,
+      "prerequisites": ["2.2.1", "3.1.3"],
+      "related": ["4.4.2"],
+      "tags": ["特徵工程", "特徵選擇", "降維"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "資料科學",
+      "estimatedTime": "5-6 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/特征选择"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://scikit-learn.org/stable/modules/feature_selection.html"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "4.4.2",
+      "name": "不平衡數據處理",
+      "description": "處理類別不平衡問題的技術：過採樣（SMOTE）、欠採樣、類別權重調整、集成方法等",
+      "category": "整合應用",
+      "level": 4,
+      "prerequisites": ["2.1.1", "2.2.1"],
+      "related": ["4.1.2", "4.4.3"],
+      "tags": ["資料處理", "不平衡資料", "SMOTE", "採樣"],
+      "difficulty": "intermediate",
+      "crossDiscipline": "資料科學",
+      "estimatedTime": "5-6 小時",
+      "resources": {
+        "articles": [],
+        "videos": [],
+        "papers": [],
+        "code": []
+      },
+      "examples": []
+    },
+    {
+      "id": "4.4.3",
+      "name": "模型集成",
+      "description": "Ensemble 方法結合多個模型提升預測效能，包含 Voting、Stacking、Blending 等策略",
+      "category": "整合應用",
+      "level": 4,
+      "prerequisites": ["3.2.2", "3.2.3"],
+      "related": ["4.4.2"],
+      "tags": ["集成學習", "模型融合", "Ensemble"],
+      "difficulty": "advanced",
+      "crossDiscipline": "機器學習",
+      "estimatedTime": "6-7 小時",
+      "resources": {
+        "articles": [
+          "https://zh.wikipedia.org/wiki/集成学习"
+        ],
+        "videos": [],
+        "papers": [],
+        "code": [
+          "https://scikit-learn.org/stable/modules/ensemble.html"
+        ]
+      },
+      "examples": []
+    },
+    {
+      "id": "4.4.4",
+      "name": "模型解釋性",
+      "description": "理解黑盒模型決策的技術，SHAP（SHapley Additive exPlanations）與 LIME（Local Interpretable Model-agnostic Explanations）提供特徵重要性分析",
+      "category": "整合應用",
+      "level": 4,
+      "prerequisites": ["3.2.1"],
+      "related": ["4.4.1"],
+      "tags": ["可解釋性", "SHAP", "LIME", "特徵重要性"],
+      "difficulty": "advanced",
+      "crossDiscipline": "機器學習",
+      "estimatedTime": "6-8 小時",
+      "resources": {
+        "articles": [],
+        "videos": [],
+        "papers": [
+          "https://arxiv.org/abs/1705.07874"
+        ],
+        "code": [
+          "https://github.com/slundberg/shap",
+          "https://github.com/marcotcr/lime"
+        ]
+      },
+      "examples": []
+    }
+  ],
+  "edges": [
+    {
+      "source": "4.1.1",
+      "target": "4.1.2",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "4.1.1",
+      "target": "4.1.3",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "4.1.1",
+      "target": "4.1.4",
+      "type": "related",
+      "strength": "strong"
+    },
+    {
+      "source": "4.1.2",
+      "target": "4.1.3",
+      "type": "related",
+      "strength": "medium"
+    },
+    {
+      "source": "4.2.1",
+      "target": "4.2.2",
+      "type": "related",
+      "strength": "medium"
+    },
+    {
+      "source": "4.2.1",
+      "target": "4.2.3",
+      "type": "related",
+      "strength": "medium"
+    },
+    {
+      "source": "4.2.2",
+      "target": "4.2.3",
+      "type": "related",
+      "strength": "medium"
+    },
+    {
+      "source": "4.3.1",
+      "target": "4.3.2",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "4.3.1",
+      "target": "4.3.3",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "4.3.2",
+      "target": "4.3.3",
+      "type": "related",
+      "strength": "medium"
+    },
+    {
+      "source": "4.4.1",
+      "target": "4.4.2",
+      "type": "related",
+      "strength": "medium"
+    },
+    {
+      "source": "4.4.1",
+      "target": "4.4.4",
+      "type": "related",
+      "strength": "medium"
+    },
+    {
+      "source": "4.4.2",
+      "target": "4.4.3",
+      "type": "related",
+      "strength": "medium"
+    },
+    {
+      "source": "2.1.1",
+      "target": "4.1.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "3.1.2",
+      "target": "4.1.1",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "1.3.1",
+      "target": "4.1.3",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "2.1.1",
+      "target": "4.1.4",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.3.4",
+      "target": "4.2.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "3.1.1",
+      "target": "4.2.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "3.1.1",
+      "target": "4.2.2",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.3.4",
+      "target": "4.2.3",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "3.1.1",
+      "target": "4.2.3",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "2.2.2",
+      "target": "4.3.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "2.2.5",
+      "target": "4.3.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "2.3.4",
+      "target": "4.3.1",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "2.2.5",
+      "target": "4.3.2",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "1.3.2",
+      "target": "4.3.3",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "2.2.1",
+      "target": "4.4.1",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "3.1.3",
+      "target": "4.4.1",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "2.1.1",
+      "target": "4.4.2",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "2.2.1",
+      "target": "4.4.2",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "3.2.2",
+      "target": "4.4.3",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "3.2.3",
+      "target": "4.4.3",
+      "type": "prerequisite",
+      "strength": "strong"
+    },
+    {
+      "source": "3.2.1",
+      "target": "4.4.4",
+      "type": "prerequisite",
+      "strength": "medium"
+    },
+    {
+      "source": "4.1.2",
+      "target": "4.4.2",
+      "type": "related",
+      "strength": "medium"
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-11-19",
+    "totalNodes": 14,
+    "author": "AI Learning Map Project",
+    "description": "模型評估與應用層，涵蓋分類與回歸評估指標、模型調優方法、實務應用技巧"
+  }
+}

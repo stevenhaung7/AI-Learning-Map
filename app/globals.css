@@ -1,0 +1,29 @@
+@import "tailwindcss/theme" layer(theme);
+@import "tailwindcss/preflight" layer(base);
+@import "tailwindcss/utilities" layer(utilities);
+
+@theme {
+  --color-level1: #10b981;
+  --color-level2: #3b82f6;
+  --color-level3: #f59e0b;
+  --color-level4: #ef4444;
+}
+
+:root {
+  --background: #0f172a;
+  --foreground: #e2e8f0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f172a;
+    --foreground: #e2e8f0;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: linear-gradient(to bottom, #0f172a, #1e1b4b);
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
